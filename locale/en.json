@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Provider balance",
+    "description": "Shows the provider wallet balance in a pill under the composer and opens a panel with 14-day spend: today, week, per-model and per-channel totals, cache share, interrupted requests, average latency and a runway forecast. Detail comes from the provider's own 30-day request ledger. API keys stay in the Host; the browser receives numbers only. Configure the provider, credential and base URL in the plugin row, then refresh the page."
+  }
+}

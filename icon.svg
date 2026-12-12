@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="dpbCoinFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a83e0"/>
+      <stop offset="1" stop-color="#2b5cb5"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="13" fill="url(#dpbCoinFill)"/>
+  <circle cx="18" cy="18" r="10.2" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M18 12.6v10.8M12.6 18h10.8" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

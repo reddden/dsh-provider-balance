@@ -1,0 +1,21 @@
+# Bundle patch: one Loader row named after the package.
+#
+# Every field below is optional. The defaults reproduce a plusvibeapi deployment; point
+# `provider`, `credential` and `baseUrl` at any OpenAI-compatible gateway that publishes a
+# balance endpoint. See README.md for the full reference.
+- insert:
+    - id: provider-balance
+      name: dsh-provider-balance
+      config:
+        provider: plusvibeapi
+        baseUrl: https://plusvibeapi.ru/v1
+        credential: PLUSVIBEAPI_API_KEY
+        label: plusvibeapi
+        # Extra wallets shown beside the headline one. Remove this entry to show only the
+        # billed gateway, or add more with the same shape.
+        wallets:
+          - id: deepseek
+            label: DeepSeek
+            baseUrl: https://api.deepseek.com
+            credential: DEEPSEEK_API_KEY
+            balancePaths: ['/user/balance']

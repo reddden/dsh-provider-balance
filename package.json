@@ -1,0 +1,61 @@
+{
+  "name": "dsh-provider-balance",
+  "version": "2.0.0",
+  "description": "Provider wallet balance and 30-day spend analytics for DeepSeek Harness, shown under the composer.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dsh-provider-balance contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reddden/dsh-provider-balance.git"
+  },
+  "homepage": "https://github.com/reddden/dsh-provider-balance#readme",
+  "bugs": {
+    "url": "https://github.com/reddden/dsh-provider-balance/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "balance",
+    "spend",
+    "usage",
+    "billing"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": "^0.2.3-alpha.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
